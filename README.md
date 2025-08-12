@@ -20,6 +20,8 @@ debe funcionar en un entorno Docker.
 - Ejecutar en la raiz: `docker-compose up --build`
 
 ## Migraciones
+- Crear las migraciones: `python manage.py makemigrations`
+
 - Ejecutar en la raiz: `python manage.py migrate`
 
 ## Correr Pruebas
